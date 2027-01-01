@@ -1,4 +1,4 @@
-FROM python:3.14-slim@sha256:cea0e6040540fb2b965b6e7fb5ffa00871e632eef63719f0ea54bca189ce14a6 AS e2etest
+FROM python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a AS e2etest
 
 COPY ./tests/e2e/requirements-dev.txt /tests/e2e/requirements-dev.txt
 RUN python -m pip install --upgrade pip
