@@ -2,7 +2,7 @@
 ARG OPENVDS_IMAGE=openvdsdebug
 FROM ${OPENVDS_IMAGE} AS openvds
 
-FROM python:3.14-alpine@sha256:26730869004e2b9c4b9ad09cab8625e81d256d1ce97e72df5520e806b1709f92
+FROM python:3.15-alpine@sha256:13776e2caf0d34b5e76aedb7cec8682d4912b694e2cfda15ec7391124c1d211b
 
 RUN apk --no-cache add \
     valgrind \
